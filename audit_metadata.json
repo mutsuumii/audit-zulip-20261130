@@ -1,0 +1,28 @@
+{
+  "source_repo": "zulip/zulip",
+  "source_url": "https://github.com/zulip/zulip",
+  "audit_date": "2026-11-30T08:22:29.497570",
+  "scanner_version": "1.3.0",
+  "findings_count": 2,
+  "severity_breakdown": {
+    "HIGH": 2
+  },
+  "findings": [
+    {
+      "id": "JS-XSS-001",
+      "name": "DOM XSS via innerHTML",
+      "severity": "HIGH",
+      "cwe": "CWE-79",
+      "file": "web/src/message_store.ts",
+      "line": 1015
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "zerver/tests/test_zilencer_analytics.py",
+      "line": 818
+    }
+  ]
+}
